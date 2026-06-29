@@ -1,0 +1,6 @@
+{
+  "name": "FitZone Gym Website",
+  "description": "A modern website for FitZone Gym featuring services, membership plans, and contact information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
